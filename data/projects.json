@@ -1,0 +1,2349 @@
+[
+  {
+    "id": "church-allinone",
+    "title": "라온 교회 올인원",
+    "category": "웹·앱",
+    "featured": true,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "1인 목회자가 본문과 설교 제목을 한 번 넣으면 예배 자막·찬양 콘티·주보·설교 후 자료까지 이어지는 맥·윈도우 무료 프로그램입니다.",
+    "problem": "혼자 목회하면 예배 자막, 찬양 콘티, 주보, 설교 후 나눔 자료, 성도 명부와 재정·행정까지 한 사람이 매주 다 챙겨야 합니다. 도구는 제각각이고 같은 본문을 여러 번 옮겨 적어야 했습니다.",
+    "approach": "'이번 주 준비함' 한 화면을 중심에 두고, 본문과 설교 제목을 한 번만 입력하면 나머지 작업이 그 정보를 이어받도록 설계했습니다. 성도 정보와 재정 자료는 교회 컴퓨터에만 저장하고 AI나 인터넷으로 보내지 않는다는 원칙을 먼저 정했습니다.",
+    "build": "이번 주 예배 준비(예배 정보·찬양 콘티·휴대폰 주보) / 설교 후 자료(인포그래픽·블로그 글·소그룹 나눔지) / 성도 명부·심방·출석 / 재정(회계장부) / 행정(일정·회의록·봉사 배정·증명서) / 백업·잠금 / 프로그램 안 자동 업데이트. 한 묶음에 예배송출·PraiseFlow 찬양 큐레이터·설교 쇼츠 제작·HWP/PDF 변환기가 함께 들어 있습니다.",
+    "outcome": "수십 곳이 넘는 교회가 쓰고 있습니다(직접 파악한 숫자). 맥(애플 칩·인텔)과 윈도우 10·11용 릴리스, 5분 57초 분량의 사용법 영상, 카카오 오픈채팅 문의 창구를 열어 두었습니다.",
+    "lessons": "",
+    "stack": [
+      "Node.js",
+      "TypeScript",
+      "Vite",
+      "macOS",
+      "Windows"
+    ],
+    "links": [
+      {
+        "label": "소개·내려받기",
+        "url": "https://raondh.github.io/church-allinone/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/RAONDH/church-allinone",
+        "verified": true
+      },
+      {
+        "label": "사용법 영상",
+        "url": "https://youtu.be/deTFqcO6v3w",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/church-allinone.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "worship-caster",
+    "title": "라온예배송출",
+    "category": "웹·앱",
+    "featured": true,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "노트북 한 대로 예배당 TV(HDMI)와 유튜브 생중계(OBS) 자막을 함께 내보내는 작은 교회용 무료 자막 프로그램입니다.",
+    "problem": "작은 교회는 예배당 화면과 유튜브 생중계 자막을 따로 준비하거나, 비싼 캡처 장비·플러그인을 갖추기 어렵습니다.",
+    "approach": "노트북 한 대에서 슬라이드를 넘기면 예배당 TV, 운영 화면, 유튜브 자막이 함께 바뀌도록 했습니다. 유튜브 자막은 OBS 브라우저 소스에 주소 하나만 넣으면 카메라 화면 위에 투명하게 얹히게 했습니다.",
+    "build": "예배당 TV·프로젝터 출력(HDMI) / OBS용 투명 자막 / 찬송가 번호 입력 / 교독문 찾기(인도자·회중 2줄) / 찬양 가사·곡 구성 / 맥·윈도우 설치본 / 사용설명서와 0~10편 사용법 영상",
+    "outcome": "100곳이 넘는 교회가 예배 화면 송출에 쓰고 있는 것으로 봅니다(직접 파악한 숫자). 맥·윈도우용 최신 버전을 내려받을 수 있고, 라온 교회 올인원 묶음에도 들어갔습니다.",
+    "lessons": "",
+    "stack": [
+      "JavaScript",
+      "HTML/CSS",
+      "OBS 브라우저 소스",
+      "macOS",
+      "Windows"
+    ],
+    "links": [
+      {
+        "label": "소개·내려받기",
+        "url": "https://raon-easypaster.github.io/worship-caster/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/worship-caster",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/worship-caster.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "raondonghaeng-org",
+    "title": "라온동행교회 홈페이지",
+    "category": "웹·앱",
+    "featured": true,
+    "status": "운영 중",
+    "period": "2025–2026",
+    "summary": "처음 오는 사람이 예배 시간·장소·분위기를 미리 알 수 있게 만든 교회 홈페이지입니다.",
+    "problem": "카페 라온트리 2층에서 예배하는 교회라, 처음 오는 분이 어디로 가서 어떻게 예배드리면 되는지 미리 알기 어려웠습니다.",
+    "approach": "'건물을 위한 교회보다 사람을 위한 교회'라는 문장을 첫 화면에 두고, '처음 오셨나요?' 안내를 단계별로 풀었습니다.",
+    "build": "예배 안내 / 처음 오셨나요? / 우리교회 / 이번 주 말씀 / 교회소식 / 주보 / 사진첩 / 오시는 길 / 공지 작성·수정 / 유튜브 설교 영상 삽입 / 구글 캘린더 일정 연동",
+    "outcome": "raondonghaeng.org 도메인으로 운영 중입니다. 예전 주소로 들어와도 이 도메인으로 이어집니다.",
+    "lessons": "",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Vercel",
+      "YouTube",
+      "Google Calendar"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raondonghaeng.org",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/raondonghang",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/raondonghaeng-org.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "auction",
+    "title": "우리 교회의 경매 준비 체크리스트",
+    "category": "웹·앱",
+    "featured": true,
+    "status": "완료",
+    "period": "2026",
+    "summary": "교회가 감당할 수 있는 비용으로 공간을 마련하도록, 경매 준비를 7단계로 점검하는 체크리스트 웹앱입니다.",
+    "problem": "부동산 경매로 예배 공간을 알아보는 교회는 확인할 것이 많지만, 무엇을 모르는지조차 정리하기 어렵습니다.",
+    "approach": "'확인한 항목에만 체크하고 모르는 것은 확인 필요로 남긴다'는 원칙을 화면에 그대로 적었습니다. 입력 내용은 서버로 보내지 않고 그 기기·브라우저에만 저장합니다.",
+    "build": "교회의 준비 / 공간 기준 / 비용 계산(만 원 단위) / 물건 점검 / 대출·명의 / 일정 준비 / 최종 판단 — 7단계 체크리스트, 자동 저장, 인쇄·PDF 저장, 초기화",
+    "outcome": "부천지방회 전도부 세미나(온교회 × 라온동행교회)를 진행하며 이 체크리스트를 함께 썼습니다.",
+    "lessons": "",
+    "stack": [
+      "HTML",
+      "JavaScript",
+      "GitHub Pages"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/auction/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/auction",
+        "verified": true
+      },
+      {
+        "label": "이전 판(이메일 보내기 포함)",
+        "url": "https://raon-easypaster.github.io/acution/",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/auction.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "laos-ai-education",
+    "title": "라오스 선생님들을 위한 3일 집중 AI 교육",
+    "category": "AI 교육",
+    "featured": true,
+    "status": "완료",
+    "period": "2026",
+    "summary": "라오스 현지 선생님·선교사를 대상으로 한 3일 AI 교육의 사전 안내, 커리큘럼, 만족도 설문까지 웹으로 준비한 교육 선교 사례입니다.",
+    "problem": "짧은 일정 안에 AI를 '구경하고 끝나는' 교육이 아니라, 돌아가서 바로 사역에 쓰는 교육이 되어야 했습니다.",
+    "approach": "교육 전에 사전 안내 페이지로 방향과 준비 사항을 먼저 나누고, 3일을 'AI 기초 → 바이브 코딩·나만의 앱 → 적용'으로 나눴습니다. 교육 후에는 오전반·야간반별 설문으로 실제 활용 가능성을 확인했습니다.",
+    "build": "사전 안내 페이지 / 3일 커리큘럼 페이지(8월 31일~, 제미나이·노트북LM·AI Studio·클로드 코드·깃허브 배포 실습) / 11문항 만족도 설문(임시저장, Google Form 자동 제출)",
+    "outcome": "2026년 8월 31일부터 9월 2일까지 수강생 16명과 함께했고, 김태주 목사와 공동으로 강의했습니다. 교육 뒤 설문(응답 11명)에서 전반적 만족도 4.4점, 사역 현장 활용 가능성 4.5점, 지속 활용 의향 4.5점(5점 만점)이 나왔습니다.",
+    "lessons": "응답자 11명 중 8명이 '조금 어렵거나 매우 어려웠다'고 답했고, 4명은 실습이 더 많기를 바랐습니다. 다음 교육은 초급·중급으로 반을 나누고 공통 실습 파일을 미리 나누는 쪽으로 고치려 합니다. 더 배우고 싶은 주제로는 영상 제작·편집과 AI 에이전트·업무 자동화(각 8명)가 가장 많았습니다.",
+    "stack": [
+      "HTML/CSS",
+      "JavaScript",
+      "Google Forms",
+      "GitHub Pages"
+    ],
+    "links": [
+      {
+        "label": "사전 안내",
+        "url": "https://raon-easypaster.github.io/laos-education/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "커리큘럼(AI 마스터 클래스)",
+        "url": "https://raon-easypaster.github.io/laos/",
+        "verified": true
+      },
+      {
+        "label": "만족도 설문",
+        "url": "https://raon-easypaster.github.io/laos-ai-training-survey/",
+        "verified": true
+      },
+      {
+        "label": "결과 보고서",
+        "url": "https://raon-easypaster.github.io/KAA/data/laos_feedback.html",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/laos-ai-education.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "praiseflow",
+    "title": "PraiseFlow 찬양 큐레이터",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "설교 본문과 제목을 넣으면 어울리는 찬송가와 CCM을 추천하는 앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "본문·설교 제목 입력 → 찬송가·CCM 추천. 올인원의 '찬양곡 선정' 메뉴로 들어가 있습니다.",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript",
+      "Vite"
+    ],
+    "links": [
+      {
+        "label": "올인원에 포함",
+        "url": "https://raondh.github.io/church-allinone/",
+        "verified": true
+      }
+    ],
+    "group": "라온 교회 올인원 구성 앱",
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ledger-app",
+    "title": "회계장부 앱",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "교회와 카페의 수입·지출을 기록하고 보고서로 정리하는 장부 앱입니다. 지금은 라온 교회 올인원의 재정 메뉴에 들어가 있습니다.",
+    "problem": "",
+    "approach": "",
+    "build": "수입·지출 장부 / 보고서. 카페 라온트리 장부(React + Vite)로 시작해 올인원 '회계장부'로 합쳐졌습니다.",
+    "outcome": "",
+    "lessons": "재정 자료는 교회 컴퓨터에만 저장하고 AI·인터넷으로 보내지 않도록 올인원에 넣었습니다.",
+    "stack": [
+      "React",
+      "Vite",
+      "JavaScript"
+    ],
+    "links": [],
+    "group": "라온 교회 올인원 구성 앱",
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": "장부 내용(금액·거래처)은 사이트에 싣지 않습니다. 화면은 기본 그림을 씁니다."
+  },
+  {
+    "id": "sermon-shorts-maker",
+    "title": "설교 쇼츠 메이커",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "설교 유튜브 링크를 넣으면 AI가 하이라이트를 찾아 자막 넣은 세로 쇼츠(1080×1920)를 만드는 앱입니다.",
+    "problem": "",
+    "approach": "공개 저장소 Rojaewon/sermon-shorts-maker를 참고해, 맥·윈도우에서 설치 파일 없이 웹앱으로 바로 실행하도록 실행 스크립트를 더했습니다.",
+    "build": "유튜브 링크 입력 → 하이라이트 구간 찾기 → 자막 → 1080×1920 영상. 맥·윈도우 더블클릭 실행.",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript",
+      "Node.js",
+      "Gemini API"
+    ],
+    "links": [
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/sermon-shorts-maker",
+        "verified": true
+      }
+    ],
+    "group": "라온 교회 올인원 구성 앱",
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "weekly-devotion-generator",
+    "title": "주간묵상 생성기",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "설교문으로 7일 가정예배 묵상지를 만드는 앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "설교문 입력 → 7일 묵상지. 결과물은 주간 묵상·가정예배 아카이브에 쌓입니다.",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "React",
+      "TypeScript"
+    ],
+    "links": [
+      {
+        "label": "주간 묵상 아카이브",
+        "url": "https://raon-easypaster.github.io/weekly/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": "라온 교회 올인원 구성 앱",
+    "thumbnail": "assets/thumbs/weekly-devotion-generator.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "hwp-pdf-to-markdown",
+    "title": "HWP/PDF → 마크다운 변환기",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "한글(.hwp)·PDF 문서를 한꺼번에 마크다운으로 바꿔 옵시디언 같은 노트 앱으로 옮기게 돕는 로컬 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "3단계 변환(hwp5txt → OLE 직접 해석 → 문자열 추출) / 성경 구절을 인용 블록으로 자동 변환 / 짧은 줄을 문단 제목으로 / PDF를 이미지로 저장",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Python",
+      "JavaScript",
+      "pyhwp"
+    ],
+    "links": [
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/hwp-pdf-to-markdown",
+        "verified": true
+      }
+    ],
+    "group": "라온 교회 올인원 구성 앱",
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "raon-planner",
+    "title": "라온 플래너",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "우선순위 업무, 구글 캘린더 일정, 일일 기록, 만다라트를 한 권의 수첩처럼 쓰는 맥·윈도우·안드로이드 무료 플래너입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "목회자용·평신도용·사회복지사용·일반용 네 가지 판 / 세 기기에서 같은 자료 사용",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "macOS",
+      "Windows",
+      "Android",
+      "Google Calendar"
+    ],
+    "links": [
+      {
+        "label": "소개·내려받기",
+        "url": "https://raondh.github.io/raon-planner/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/raon-planner.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "easydeck",
+    "title": "EasyDeck",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "장비 없이 화면 위 버튼판으로 단축키·자막 입력·앱 실행·음량 조절을 하는 맥·윈도우용 소프트웨어 스트림덱입니다.",
+    "problem": "",
+    "approach": "윈도우 전용 subiDeck의 개념을 보고 macOS 네이티브 앱으로 만들고 기능을 보완했습니다.",
+    "build": "끌어다 놓아 버튼 만들기 / 버튼·토글·노브·슬라이더·타이머 / 누를 때 쓰던 프로그램의 포커스 유지 / 사진 설명서(PDF)",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Swift(macOS)",
+      "Windows"
+    ],
+    "links": [
+      {
+        "label": "소개·내려받기",
+        "url": "https://raondh.github.io/easydeck/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/RAONDH/easydeck",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/easydeck.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "raon-music-sheet",
+    "title": "RAON music sheet",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "찬양팀이 악보를 등록하고 주일 콘티를 짜서 링크로 나누는 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "악보 등록(Key·BPM·YouTube·PDF·이미지) / 콘티 작성·드래그 정렬 / 로그인 없이 보는 공유 링크 / 팀 관리 / 예배 중 인도자 따라가기·악보 필기 / 매일 새벽 새 곡을 찾아 악보가 있는 곡을 자동으로 추가하고 아침에 결과 보고",
+    "outcome": "새벽 자동 추가 기록(작업 기록 기준): 12월 7일 22곡, 8일 20곡, 9일 11곡, 10일 10곡, 11일 3곡, 12일 10곡, 14일 7곡. 13일에는 로그인이 풀려 쉬었고, 먼저 로그인을 확인하는 장치가 알림을 보냈습니다.",
+    "lessons": "",
+    "stack": [
+      "React 19",
+      "Vite",
+      "Express",
+      "MongoDB Atlas",
+      "Vercel"
+    ],
+    "links": [
+      {
+        "label": "앱",
+        "url": "https://raon-music-sheet.vercel.app",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "사용법",
+        "url": "https://raon-easypaster.github.io/raon-music-sheet-guide/",
+        "verified": true
+      },
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/RAONDH/raon-music-sheet",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/raon-music-sheet.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "budget",
+    "title": "교회·카페 시설 공사 예산·집행표",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "교회 이전과 카페 공사의 예산, 실제 지출, 시공 진행을 한 페이지에서 보는 표입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": "금액이 들어 있어 링크와 화면을 싣지 않았습니다."
+  },
+  {
+    "id": "number-score-converter",
+    "title": "간보 → 오선보 변환기",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "중국 숫자 악보(간보) 사진을 올리면 오선보로 바꿔 MusicXML·PDF·PNG·MIDI로 내려받는 웹앱입니다.",
+    "problem": "",
+    "approach": "인식은 100% 정확할 수 없으므로 '자동 인식 + 쉬운 수정'을 중심에 두었습니다. 인식 결과를 사람이 고칠 수 있는 간보 텍스트로 보여 줍니다.",
+    "build": "사진 → 전처리 → Claude Vision(마디 단위) → 간보 텍스트 편집 → MusicXML → 오선보 미리보기·내보내기 / 자동 점검(MusicXML 4.0 XSD 검증)",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Next.js",
+      "Claude Vision",
+      "MusicXML",
+      "Electron"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "lao-sacred-translator",
+    "title": "라오스 종교·왕실어 번역 플랫폼 (LSLT)",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "일반 라오어·불교 종교어·왕실어·한국어를 서로 번역하고, 문헌을 지식 베이스로 쌓는 선교사용 번역 연구 도구입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "문헌 업로드(PDF·Word·EPUB·MD) 후 RAG 색인 / 다중 문체 번역 / 용어 사전 매핑 / 음성 입력·발음 출력 / 불교 문화권 오해 표현 점검",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript",
+      "Python",
+      "RAG"
+    ],
+    "links": [
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/lao-sacred-translator",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ai-consolemate",
+    "title": "AI 콘솔메이트",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "예배 음향 콘솔(Behringer WING) 옆에서 말로 요청하면 Claude가 콘솔을 조작하거나 해결 방법을 알려 주는 음향 도우미입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "신호 흐름도 화면 / 슬라이더 직접 조절 / 말로 요청하기 / 예배 순서 버튼(저장·미리보기·되돌리기)",
+    "outcome": "",
+    "lessons": "예배당 메인 출력 뮤트는 안전을 위해 순서 버튼에 담지 않았습니다.",
+    "stack": [
+      "Claude",
+      "WING 콘솔 연동"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "easypulpit",
+    "title": "쉬운강단 (EasyPulpit)",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "스마트 안경(Even G2)에 설교 원고를 띄우고 안경 터치패드나 반지로 넘기는 강단용 앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Even G2",
+      "Claude"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": "시뮬레이터에서만 확인했고, 실제 안경에서는 아직 시험하지 않았습니다(README 기준)."
+  },
+  {
+    "id": "care-center-office",
+    "title": "다함께돌봄센터 통합 업무 앱",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "돌봄센터 선생님들이 업무 분장·인수인계·예결산·문서 작성을 한 앱에서 처리하도록 돕는 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "공동 업무 / 회계·예결산 / 문서·보고(한글 양식 채우기) / 백업·복원 / 자동 점검 107/107 통과(README 기준)",
+    "outcome": "로컬에서 작동하며, 실제 운영은 센터 결정과 자료를 기다리고 있습니다(2026-11-20 README 기준).",
+    "lessons": "",
+    "stack": [
+      "Next.js",
+      "Drizzle",
+      "이음오피스 연동"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "withfriends-homepage",
+    "title": "사단법인 위드프렌즈 홈페이지",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "지역아동센터 3곳과 다함께돌봄센터 2곳을 운영하는 아동복지 법인의 반응형 정적 홈페이지입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "소개 / 주요사업 / 운영시설 5개소(유형 필터) / 센터 상세 / 활동소식 / 참여·후원 / 빌드 도구 없이 일반 웹호스팅에 바로 올림",
+    "outcome": "시안을 공개해 두고 법인과 함께 지금도 고치고 있습니다.",
+    "lessons": "",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Vercel"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://withfriends-homepage.vercel.app",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/withfriends-homepage",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/withfriends-homepage.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ineuna-homepage",
+    "title": "INEUNA 홈페이지 개편 시안",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "INEUNA 홈페이지를 새로 짜는 정적 HTML 시안입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "시안",
+        "url": "https://ineuna-homepage.vercel.app",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/ineuna-homepage.webp",
+    "verified": true,
+    "note": "시안 단계 — 사진 사용 허락·연락처는 담당자 확인 후 확정(README 기준)."
+  },
+  {
+    "id": "ikea-kitchen-ai-planner",
+    "title": "주방 설계 AI 분석기",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "주방 현장 사진과 이케아 도면을 올리면 치수 오차를 찾고, 시공 데이터와 연결해 해결 공법과 추가 견적을 리포트로 내는 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "후드 센터 편차·배관 간섭·가벽 보강·타일 단차 감지 / 시공 DB 검색 / 도면 하단 리포트 / 윈도우·맥 바로가기 실행",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Python",
+      "RAG",
+      "JavaScript"
+    ],
+    "links": [
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/ikea-kitchen-ai-planner",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "sowon-coffee-label",
+    "title": "소원커피 원두 라벨 편집기",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "원두 정보(산지·품종·가공·컵노트·로스팅 날짜)를 넣어 라벨을 만들고 PNG나 PDF로 저장하는 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript",
+      "GitHub Actions",
+      "GitHub Pages"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/sowon-coffee-label/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/sowon-coffee-label",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/sowon-coffee-label.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "raon-game-heaven",
+    "title": "라온 게임 천국",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "큰 화면에 진행 화면을 띄우고 참가자가 휴대폰으로 QR을 찍어 팀 대항 게임을 하는, 같은 와이파이 안에서만 도는 게임 진행 앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "로그인·결제·앱 설치 없음 / 맥 앱으로 더블클릭 실행 / 퀴즈 데이터",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Node.js",
+      "QR"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "barista-game",
+    "title": "라온트리 바리스타 (3D 게임)",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "카페 라온트리를 배경으로 한 3D 바리스타 게임으로, index.html 하나로 동작합니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML",
+      "JavaScript",
+      "3D"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "live-vote-ko",
+    "title": "실시간 투표·퀴즈 한국어판",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "청중이 휴대폰으로 4자리 코드를 넣고 투표·워드클라우드·퀴즈에 참여하는 오픈소스 도구를 한국어로 옮긴 판입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript",
+      "Vercel",
+      "Supabase"
+    ],
+    "links": [
+      {
+        "label": "포크 저장소",
+        "url": "https://github.com/raon-easypaster/live-vote-ko",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": "원본은 공개 오픈소스(포크)입니다."
+  },
+  {
+    "id": "cenacle",
+    "title": "소그룹 기도 게시판 한국어판",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "소그룹 한 곳만을 위한 비공개 기도 게시판을 한국어로 바꾸고 큰 글씨를 적용한 판입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Cloudflare Workers",
+      "D1"
+    ],
+    "links": [
+      {
+        "label": "포크 저장소",
+        "url": "https://github.com/raon-easypaster/cenacle",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": "원본은 공개 오픈소스(포크)입니다."
+  },
+  {
+    "id": "quiz-app",
+    "title": "라온 팀 퀴즈대회 앱",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2025",
+    "summary": "5개 분야·100~500점 문제판으로 최대 4팀이 겨루는 퀴즈대회 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "React",
+      "Vite"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/quiz_easypaster/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/quiz_easypaster",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/quiz-app.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "chrismas-quiz",
+    "title": "성탄 퀴즈대회",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2025–2026",
+    "summary": "팀을 정하고 문제를 고쳐 쓸 수 있는 교회 성탄 퀴즈대회 화면입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "JavaScript"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/chrismas_quiz/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/chrismas-quiz.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "english-word",
+    "title": "영어 단어 학습 시스템",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "초등부터 고3·수능 필수까지 학년별 단어를 회당 30개씩 단어→예문→퀴즈→오답 순서로 익히는 학습기입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML",
+      "JavaScript",
+      "JSON"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/english_word/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/english-word.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "quizgen-english",
+    "title": "영어 문제 생성 플랫폼 (QuizGen)",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "교과서·모의고사 본문으로 영어 문제를 만드는 플랫폼의 1단계 시제품입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Python"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "adhd-check",
+    "title": "ADHD 특성 자가 선별 웹앱",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "의료 진단이 아닌 교육·자가 선별용으로, 규칙 기반 점수와 선택형 AI 설명을 엄격히 나눈 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "아동·청소년·성인 / 한 화면 한 문항 / 규칙 기반 점수 / 동의 기반 기기 저장과 전체 삭제 / 한국어 PDF 보고서",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Web",
+      "OpenAI/Gemini(선택)"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "student-record",
+    "title": "학교생활기록부 관리·진로 분석",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "고등학생이 3년간 성적과 생기부 활동을 쌓고, 희망 대학 전형과 AI로 비교해 보완 전략을 세우는 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript",
+      "Supabase",
+      "Gemini"
+    ],
+    "links": [
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/student-record",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "stu2026",
+    "title": "외래신앙상담 예약 시스템",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "학생이 상담 가능한 시간을 보고 1:1 신앙상담을 예약하고, 관리자가 승인하는 예약 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": "공개 페이지에 연락처가 있어 링크를 싣지 않았습니다."
+  },
+  {
+    "id": "hillsodadal",
+    "title": "이용신청 관리 시스템 안내",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "신청서가 Google Apps Script를 거쳐 스프레드시트에 쌓이고, 우선순위 점수와 통계가 자동으로 정리되는 흐름을 안내하는 페이지입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Google Apps Script",
+      "Google Sheets"
+    ],
+    "links": [
+      {
+        "label": "안내 페이지",
+        "url": "https://raon-easypaster.github.io/hillsodadal/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/hillsodadal.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "pdf2jpg",
+    "title": "PDF → JPG 변환기",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "PDF를 서버로 보내지 않고 브라우저 안에서 JPG로 바꾸는 웹앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "React",
+      "Vite",
+      "pdf.js"
+    ],
+    "links": [
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/pdf2jpge",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ai-slide-editor",
+    "title": "AI 슬라이드 편집기",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "PDF를 올려 슬라이드를 분석·편집하는 시제품입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Next.js"
+    ],
+    "links": [
+      {
+        "label": "시제품",
+        "url": "https://ai-slide-editor-one.vercel.app",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/ai-slide-editor.webp",
+    "verified": false,
+    "note": null
+  },
+  {
+    "id": "the-seer",
+    "title": "The Seer × RAON 교육선교",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "선교사·목회자 자녀(MK·PK)를 위한 교육·섬김 사업을 소개하는 페이지입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML",
+      "Vercel"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/the_seer/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/the-seer.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "raontree-archive",
+    "title": "카페 라온트리 아카이브",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2025–2026",
+    "summary": "메뉴·싱글 오리진·음료와 디저트 레시피·운영 안내·교육 자료를 모은 카페 기록 보관소입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/raontree/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/raontree-archive.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "raontree-coffee-class",
+    "title": "라온트리 스페셜티 커피 클래스 (벵골어)",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "라온트리 커피 클래스 소개를 벵골어로 만든 페이지입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/dakaedu/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/raontree-coffee-class.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "taco-recipe",
+    "title": "덴버 타코 하우스 레시피 기록",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2025",
+    "summary": "문 닫은 70년 된 식당의 맛을 기억하려고 받은 레시피를 정리한 페이지입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/taco/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/taco-recipe.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "insurance-report",
+    "title": "보험 상품 전환 검토 보고서",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "보험 상품 전환 제안을 기존 계약 유지와 비교하고, 확인할 위험 신호와 상담 때 물을 질문을 정리한 인터랙티브 보고서입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": "개인 이름이 들어 있어 링크를 싣지 않았습니다."
+  },
+  {
+    "id": "wedding-program",
+    "title": "결혼예식 웹 순서지",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "하객이 휴대폰으로 보는 결혼예식 순서지(찬송·성경 본문 포함)입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML",
+      "GitHub Pages"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-webapp.webp",
+    "verified": true,
+    "note": "신랑·신부와 가족 이름이 들어 있어 링크를 싣지 않았습니다."
+  },
+  {
+    "id": "raon-survey",
+    "title": "교회×카페 기억과 이야기 설문",
+    "category": "웹·앱",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "교회와 카페 라온트리를 처음 만난 장면, 함께 웃고 울었던 일을 6개 질문으로 모으는 설문입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "설문",
+        "url": "https://raon-easypaster.github.io/raon-survey/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/raon-survey.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ministry-skills",
+    "title": "사역용 Claude 스킬",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2025–2026",
+    "summary": "설교 연구부터 묵상·소그룹·가정예배·인포그래픽·PDF·원고 다듬기까지, 목회에서 되풀이되는 일을 다양한 Claude 스킬로 직접 만들어 쓰고 있습니다.",
+    "problem": "",
+    "approach": "",
+    "build": "예: sermon-research / sermon-analysis / sermon-meditation / sermon-infographic / sermon-pdf / small-group-study / family-worship / weekly-devotion / easypastor-style / manuscript-editing / writing-pipeline / laon-sermons",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Claude Skills",
+      "Markdown",
+      "Python(Jinja2·WeasyPrint)"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-ministry.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "sermon-pipeline",
+    "title": "설교 콘텐츠 파이프라인",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "주일 설교 하나로 주간 묵상, 소그룹 나눔지, 설교 인포그래픽을 만들어 각각의 아카이브에 쌓는 흐름입니다.",
+    "problem": "",
+    "approach": "'설교문 완성'이라고 말할 때만 시작합니다. 원고에 없는 내용은 넣지 않고, 검사를 통과하지 못하면 올리지 않으며, 기존 파일은 고치거나 지우지 않습니다.",
+    "build": "",
+    "outcome": "2026년 12월 13일 설교(고린도전서 2:10-16)로 인포그래픽·장년 나눔지·청소년 나눔지·주간묵상 네 가지를 만들어 올렸습니다(네 주소 모두 열림 확인).",
+    "lessons": "",
+    "stack": [
+      "Claude Skills",
+      "HTML",
+      "GitHub Pages"
+    ],
+    "links": [
+      {
+        "label": "설교 인포그래픽",
+        "url": "https://raon-easypaster.github.io/infographic/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "주간 묵상",
+        "url": "https://raon-easypaster.github.io/weekly/",
+        "verified": true
+      },
+      {
+        "label": "소그룹 나눔지",
+        "url": "https://raon-easypaster.github.io/share/",
+        "verified": true
+      },
+      {
+        "label": "가정예배",
+        "url": "https://raon-easypaster.github.io/daily/",
+        "verified": true
+      },
+      {
+        "label": "설교 인포그래픽 예시(2026.11.08)",
+        "url": "https://raon-easypaster.github.io/sermon-261108-1cor1-10-17/",
+        "verified": true
+      },
+      {
+        "label": "12/13 인포그래픽",
+        "url": "https://raon-easypaster.github.io/infographic/2026/261213info.html",
+        "verified": true
+      },
+      {
+        "label": "12/13 장년 나눔지",
+        "url": "https://raon-easypaster.github.io/share/adult/261213.html",
+        "verified": true
+      },
+      {
+        "label": "12/13 청소년 나눔지",
+        "url": "https://raon-easypaster.github.io/share/youth/261213.html",
+        "verified": true
+      },
+      {
+        "label": "12/13 주간묵상",
+        "url": "https://raon-easypaster.github.io/weekly/2026/261213daily.html",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/sermon-pipeline.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "laon-sermons",
+    "title": "설교 아카이브 스킬",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2016–2026",
+    "summary": "2016년부터 이어 온 라온동행교회 설교를 성경 권별로 색인해, 새 설교를 준비할 때 지난 본문과 주제를 확인하게 돕는 스킬입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Claude Skills",
+      "Markdown"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-ministry.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "archive-forms",
+    "title": "예식·서식 아카이브",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "세례·성찬 예식서, 기도 서식, 행정 기록을 모은 교회 서식 보관소입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/archive/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/archive-forms.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "bible-archive",
+    "title": "성경 자료실",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "본문별·주제별 성경 연구 자료를 찾아보는 교회 자료실입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/bible/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/bible-archive.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "bible-study-person",
+    "title": "인물 성경공부 자료 생성기",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "완료",
+    "period": "2025",
+    "summary": "인물 성경공부 자료를 만드는 AI Studio 앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript",
+      "Gemini AI Studio"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/bible_study_person/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-ministry.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "bcjkehc",
+    "title": "부천지방회 온라인 자료실",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "정기지방회 서무부 매뉴얼, 의장 회의 진행 시나리오, AI 목회 도구 가이드를 모은 지방회 포털입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/bcjkehc/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "제55회 회무록",
+        "url": "https://raon-easypaster.github.io/bcjkehc2/",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/bcjkehc.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "assembly-120th",
+    "title": "교단 제120년차 총회 정책자료집·비전 카드",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "기독교대한성결교회 제120년차 총회 10대 비전 정책을 자료집 랜딩페이지와 카드 사이트로 만든 작업입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
+    "links": [
+      {
+        "label": "정책자료집",
+        "url": "https://raon-easypaster.github.io/assembly-120th-policy/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "비전 카드",
+        "url": "https://raon-easypaster.github.io/assembly-120th-cards/",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/assembly-120th.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "assembly-minutes",
+    "title": "사무총회록 자동화",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2025–2026",
+    "summary": "엑셀 자료를 정리해 사무총회 문서를 웹 페이지로 만들고 교회 홈페이지에 게시하는 작업입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Excel",
+      "Python",
+      "HTML"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-ministry.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "obsidian-a4p",
+    "title": "A4P 성경구절 (옵시디언 플러그인)",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "옵시디언 노트를 쓰다가 장절 참조로 성경 구절을 찾아 인용 콜아웃으로 넣는 플러그인입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Obsidian",
+      "TypeScript"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-ministry.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "shorts-automation",
+    "title": "지명 쇼츠·말씀묵상 모션쇼츠 자동 제작·업로드",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "성경 지명 쇼츠와 말씀묵상 모션쇼츠를 정해진 요일에 만들어 유튜브 RAON 채널에 올리는 작업입니다. 설교 한 대목으로 쇼츠를 만들기도 합니다.",
+    "problem": "",
+    "approach": "",
+    "build": "지명 쇼츠: 화·목·토 / 말씀묵상 모션쇼츠: 월·수·금(새벽 제작 → 아침 미리보기 → 업로드) / 제목·설명 승인 후 공개 업로드",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Python",
+      "TTS",
+      "YouTube API"
+    ],
+    "links": [
+      {
+        "label": "유튜브 RAON 채널",
+        "url": "https://www.youtube.com/@RAON_76",
+        "verified": true
+      },
+      {
+        "label": "쇼츠 예시 「미리 크리스마스」",
+        "url": "https://www.youtube.com/shorts/0ATirrNMLbA",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-ministry.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "video-kit",
+    "title": "포터블 영상 키트",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "자비스 맥에서 쓰던 영상·음성 제작 스킬과 도구, 작업 지침을 새 맥으로 옮겨 그대로 다시 쓰게 만든 설치 꾸러미입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "설치 전 미리 보기(--dry-run) / 다시 실행해도 안전한 설치 / 비밀값 파일은 일부러 넣지 않고 직접 옮기게 함 / 설치 뒤 확인 세 가지",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Shell",
+      "Claude Code",
+      "Homebrew"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-ministry.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "security-checklist",
+    "title": "보안 점검 체크리스트·비밀값 검사 도구",
+    "category": "사역 자동화",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "공개 저장소나 페이지에 키·비밀번호 같은 비밀값이 섞여 나가지 않도록 올리기 전에 점검하는 체크리스트와 검사 도구입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Python",
+      "Shell"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-ministry.webp",
+    "verified": false,
+    "note": null
+  },
+  {
+    "id": "ai-beyond-fear",
+    "title": "「AI, 두려움을 넘어 일상으로」 교육 가이드",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "목회자·사역자를 위한 AI 교육 가이드를 40가지 주제로 다듬은 교재입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Markdown",
+      "Web"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-education.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "kaa-archive",
+    "title": "한국AI연구소 아카이브",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "목회자 AI 특강 슬라이드, 라오스 결과 보고서, 상황별 시작점 추천을 모은 교육 자료실입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML",
+      "TypeScript",
+      "Python"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/KAA/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/kaa-archive.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ai-edu-3weeks",
+    "title": "AI 교육 3주 과정 — 입문부터 바이브 코딩까지",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "6월 세 번의 목요일 오전, AI 이해·제미나이 프롬프트부터 바이브 코딩까지 이어 가는 교육 과정 페이지입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "과정 페이지",
+        "url": "https://raon-easypaster.github.io/aiedu/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/ai-edu-3weeks.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ai-edu-infographic",
+    "title": "이광복 강사 AI 교육 소개",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "목회자·선교사·사회복지사별 맞춤 AI 실무 교육을 소개하는 강사 인포그래픽입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/infomation/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/ai-edu-infographic.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ai-studio-shelf",
+    "title": "라온 AI 공방 — 도구 서가",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2025–2026",
+    "summary": "설교·묵상·카페 로스팅·행정 업무를 위해 열 달 동안 만든 AI 도구를 만든 순서대로 정리한 서가입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/aistudio/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/ai-studio-shelf.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ai-seminar",
+    "title": "AI 활용 세미나",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2025",
+    "summary": "AI 활용 세미나 자료 앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript",
+      "AI Studio"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/ai_edu/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/ai-seminar.webp",
+    "verified": false,
+    "note": null
+  },
+  {
+    "id": "center2026",
+    "title": "지역아동센터·다함께돌봄센터 AI 교육",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "센터 교사와 센터장이 홈페이지·수업용 AI 앱·수업 자료·음악 만들기를 바로 실습하는 교육 아카이브입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/center2026/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/center2026.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "shfirst-workshop",
+    "title": "교회학교 AI 워크숍",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "교회학교 교사가 설교·공과·2부 활동에 바로 쓰도록 '완성품'보다 '활용 구조'를 만드는 실습 워크숍입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "워크숍 페이지",
+        "url": "https://raon-easypaster.github.io/shfirst/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/shfirst-workshop.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "bokji-skillbook",
+    "title": "사회복지 스킬북",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "사회복지사가 이미 구독하는 AI로 아이디어 회의·계획서·결과보고서·홍보글을 쓰도록 돕는 업무 스킬 묶음입니다. 무료 오피스 프로그램 이음오피스에서 가져와 쓰도록 만들어 배포했습니다.",
+    "problem": "",
+    "approach": "",
+    "build": "/bokji-org(기관 소개) / bokji-ideas(아이디어 회의) / bokji-plan(계획서) / bokji-report(결과보고서) / bokji-promo(홍보글) / bokji-template(내 양식 등록)",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Claude Skills",
+      "이음오피스"
+    ],
+    "links": [
+      {
+        "label": "소스 코드",
+        "url": "https://github.com/raon-easypaster/bokji-skillbook",
+        "verified": true
+      },
+      {
+        "label": "이음오피스",
+        "url": "https://ieumoffice.com",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-education.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "proposal-social",
+    "title": "사회복지사 사업계획서 프롬프트 생성기",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2025",
+    "summary": "사업계획서용 프롬프트를 만들어 주는 앱입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "TypeScript",
+      "AI Studio"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/proposal_social/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-education.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "church-ai-bootcamp",
+    "title": "교회 AI 부트캠프",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "교회 대상 AI 부트캠프 과정 소개와 슬라이드입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Slides"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-education.webp",
+    "verified": false,
+    "note": null
+  },
+  {
+    "id": "llm-wiki",
+    "title": "목회자 LLM-Wiki 스타터킷",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "옵시디언 노트 안에서 AI와 함께 목회 자료를 쌓는 위키 스타터킷입니다. 구요한 님의 작업을 바탕으로 김태주 목사가 고친 것을 다시 목회 현장에 맞게 바꿨습니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Obsidian",
+      "Claude Code"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-education.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "daka",
+    "title": "라오스 선교 대시보드",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2025–2026",
+    "summary": "라오스 선교 일정을 보는 대시보드입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/daka/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/daka.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "manila-mission",
+    "title": "마닐라 단기선교 대시보드",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2025–2026",
+    "summary": "2026 마닐라 단기선교 일정을 보는 대시보드입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/philiphin/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/manila-mission.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "korean-history",
+    "title": "한국 전근대사 연대기",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "선사부터 조선 후기까지 흐름을 시대별로 보는 학습 페이지입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "HTML"
+    ],
+    "links": [
+      {
+        "label": "라이브 사이트",
+        "url": "https://raon-easypaster.github.io/juye_classroom/",
+        "verified": true,
+        "shot": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/korean-history.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "ai-play-lectures",
+    "title": "「AI 놀자」·「AI는 처음이지?」 등 강의안",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "AI를 처음 만나는 분들을 위해 만든 입문 강의안들입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Slides",
+      "HTML"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-education.webp",
+    "verified": false,
+    "note": null
+  },
+  {
+    "id": "laos-flower-pdf",
+    "title": "라오스 플라워숍 선교 연구 (PDF)",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "라오스에서 꽃집을 통한 선교 가능성을 정리한 연구 자료입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "PDF"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-education.webp",
+    "verified": false,
+    "note": null
+  },
+  {
+    "id": "simgok-coffee-pdf",
+    "title": "심곡동 사회복지관 커피수업 (PDF)",
+    "category": "AI 교육",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "사회복지관에서 진행한 커피 수업 교안입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "PDF"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-education.webp",
+    "verified": false,
+    "note": null
+  },
+  {
+    "id": "raon-acts",
+    "title": "『라온행전 — 함께 걷는 즐거움』",
+    "category": "출판",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "'쉬운목사'라는 이름에서 시작해 라온동행교회와 카페 라온트리가 걸어온 길과 거기서 배운 것을 1인칭으로 쓴 책입니다(라온페이지).",
+    "problem": "",
+    "approach": "",
+    "build": "2부 23편 — 1부 「라온이 걸어온 길」, 2부 「라온이 배운 것」. 각 장은 이야기 → 성찰 → 묵상 순서로 쓰고, 끝에 〈라온 묵상〉 한 문장을 둡니다.",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "집필",
+      "Obsidian"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-publishing.webp",
+    "verified": true,
+    "note": "최종 검수 단계(2026년 9월 기준)"
+  },
+  {
+    "id": "my-way-ai",
+    "title": "『내 맘대로 AI』 (공저)",
+    "category": "출판",
+    "featured": false,
+    "status": "진행 중",
+    "period": "2026",
+    "summary": "AI를 배우는 책이 아니라 내 일과 자리에 맞게 AI를 쓰는 법을 다루는 책으로, 온교회 김태주 목사와 함께 씁니다.",
+    "problem": "",
+    "approach": "",
+    "build": "본문은 하나로 쓰고 각 장 끝에 '회사·가게·일상'과 '교회·사역' 두 갈래 예시를 붙였습니다. ACTF 4단계, 핑퐁 대화법, 내 자료를 먹이는 법, 바이브코딩, 세컨드 브레인 등 15편 초안(2026년 8월 기준).",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "집필",
+      "Obsidian"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-publishing.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "wesley-original-sin",
+    "title": "웨슬리 『원죄론』(1757) 한국어 초벌 번역",
+    "category": "출판",
+    "featured": false,
+    "status": "완료",
+    "period": "2026",
+    "summary": "저작권이 끝난 웨슬리 『원죄론』을 Claude로 초벌 번역하고, 판독 불가·추정 부분을 역주로 밝힌 읽기용 페이지입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "사람 검토 전 AI 초벌임을 맨 앞에 밝히고, 깨진 OCR은 추정·판독 불가로 표시했습니다.",
+    "stack": [
+      "Claude",
+      "Markdown",
+      "GitHub Pages"
+    ],
+    "links": [
+      {
+        "label": "읽기 페이지",
+        "url": "https://raon-easypaster.github.io/wesley-original-sin-ko/",
+        "verified": true,
+        "shot": true
+      },
+      {
+        "label": "소스",
+        "url": "https://github.com/raon-easypaster/wesley-original-sin-ko",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/wesley-original-sin.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "blog",
+    "title": "블로그 「쉬운목사 이광복의 즐거운 묵상 나누기」",
+    "category": "출판",
+    "featured": false,
+    "status": "운영 중",
+    "period": "",
+    "summary": "설교와 묵상을 나누는 네이버 블로그입니다.",
+    "problem": "",
+    "approach": "",
+    "build": "",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Naver Blog"
+    ],
+    "links": [
+      {
+        "label": "블로그",
+        "url": "https://blog.naver.com/galeb76",
+        "verified": true
+      }
+    ],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-publishing.webp",
+    "verified": true,
+    "note": null
+  },
+  {
+    "id": "jarvis",
+    "title": "자비스 — AI 업무 운영 체계",
+    "category": "AI 운영체계",
+    "featured": false,
+    "status": "운영 중",
+    "period": "2026",
+    "summary": "맥 미니 위에서 여러 AI 에이전트가 텔레그램으로 지시를 받고 결과를 보고하며, 옵시디언 노트와 이어지는 개인 업무 자동화 체계입니다.",
+    "problem": "",
+    "approach": "일은 정해진 때에 하는 일과 말할 때만 하는 일로 나눕니다. 결과는 늘 메시지로 보고하고, 밖에 올리는 일은 승인을 받은 뒤에만 합니다. 비밀값은 화면이나 메시지에 쓰지 않습니다.",
+    "build": "맡기는 일: 쇼츠 제작·업로드 / 악보 새벽 자동 추가와 아침 보고 / 설교 후 나눔 자료 만들기 / 블로그 정기 발행 / 쇼츠 댓글 확인 / 자료 조사·정리",
+    "outcome": "",
+    "lessons": "",
+    "stack": [
+      "Claude Code",
+      "Telegram",
+      "Obsidian"
+    ],
+    "links": [],
+    "group": null,
+    "thumbnail": "assets/thumbs/default-ops.webp",
+    "verified": true,
+    "note": "내부 구조와 주소는 공개하지 않고 개념만 소개합니다."
+  }
+]
